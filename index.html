@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="so"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16051f"><title>Hadiyad Sanad Cusub</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at center,#321044,#100719 55%,#050309);color:#fff;font-family:Georgia,serif}
+main{width:min(940px,94vw);margin:auto;padding:28px 0 55px}.top{text-align:center;letter-spacing:.3em;color:#ff9bed;font:12px Arial}
+h1{text-align:center;font:clamp(32px,7vw,64px) Arial;color:#ff56d8;text-shadow:0 0 10px #ff39d0,0 0 28px #9d45ff}
+.sub{text-align:center;color:#e6b8ef;font:13px Arial;letter-spacing:.15em}
+.panel{border:1px solid #d84bc2;background:linear-gradient(145deg,#300e41ee,#0d0517f2);box-shadow:0 0 24px #ff2bcd33,inset 0 0 28px #af36ff20;border-radius:15px;padding:clamp(18px,4vw,34px);margin:18px auto}
+.envelope-wrap{display:grid;place-items:center;min-height:190px}.envelope{width:180px;height:118px;position:relative;cursor:pointer;filter:drop-shadow(0 0 17px #ff39d0);transition:.5s}
+.env-back{position:absolute;inset:0;background:#681b83;border:1px solid #ff8de9;border-radius:7px}
+.env-flap{position:absolute;inset:0;background:linear-gradient(135deg,#e24ad0,#7821a5);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .8s;z-index:3}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#b52d9d,#4d176e);clip-path:polygon(0 100%,0 0,50% 57%,100% 0,100% 100%);z-index:2}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}.hint{text-align:center;color:#e7b8ee;font:12px Arial;margin-top:10px}
+.letter{display:none}.letter.show{display:block;animation:appear .8s ease}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.script{text-align:center;color:#ff9be9;font-style:italic;font-size:clamp(25px,5vw,42px);text-shadow:0 0 13px #ff39d0}
+.message{white-space:pre-wrap;text-align:center;line-height:1.8;color:#f8e5fb;font-size:16px}.sign{text-align:right;color:#ff9be9;font-style:italic;margin-top:24px}
+.gallery-title{text-align:center;color:#ff8de9;font:14px Arial;letter-spacing:.2em}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+.photo{height:260px;border:1px solid #fa79e2;border-radius:9px;overflow:hidden;box-shadow:0 0 17px #9c2ab7;background:#210c2d}.photo img{width:100%;height:100%;object-fit:cover}
+.controls{font:13px Arial;color:#f5d8fa}.controls summary{cursor:pointer;color:#ff9be9}
+form{display:grid;gap:10px;margin-top:15px}label{display:grid;gap:5px;color:#eac7f0}
+input,textarea{width:100%;background:#0d0614;color:white;border:1px solid #8f3e9d;border-radius:7px;padding:11px;font:14px Arial}textarea{min-height:100px}
+button{background:linear-gradient(90deg,#a82baf,#e83abf);color:white;border:0;border-radius:8px;padding:12px;font-weight:bold}
+.note{text-align:center;color:#b994c4;font:11px Arial;margin-top:22px}
+</style></head><body><main>
+<div class="top">A SPECIAL DIGITAL SURPRISE</div><h1>HAPPY NEW YEAR 2027</h1><p class="sub" id="toLine">A GIFT MADE JUST FOR MAARIA MAXAMED OMAR</p>
+<section class="panel envelope-wrap" id="envelopePanel"><div>
+<div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Fur baqshadda"><div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div></div>
+<div class="hint">Taabo baqshadda si aad u furto ✦</div></div></section>
+<section class="panel letter" id="letter"><p class="script">Happy New Year 2027</p>
+<div class="message" id="letterMessage">Sanad cusub oo farxad, caafimaad iyo guul kuu horseeda ayaan kuu rajaynayaa.
+Waxaan rajaynayaa in riyooyinkaaga iyo qorshayaashaadu rumoobaan.
+Mahadsanid inaad tahay qof gaar ah.</div><div class="sign" id="signature">— Aniga</div></section>
+<section class="panel"><p class="gallery-title">✦ OUR SPECIAL MOMENTS ✦</p><div class="gallery">
+<div class="photo"><img src="sawirro/sawir-1.jpg" alt="Sawirka hadiyadda 1" loading="lazy"></div>
+<div class="photo"><img src="sawirro/sawir-2.jpg" alt="Sawirka hadiyadda 2" loading="lazy"></div>
+<div class="photo"><img src="sawirro/sawir-3.jpg" alt="Sawirka hadiyadda 3" loading="lazy"></div>
+<div class="photo"><img src="sawirro/sawir-4.jpg" alt="Sawirka hadiyadda 4" loading="lazy"></div>
+<div class="photo"><img src="sawirro/sawir-5.jpg" alt="Sawirka hadiyadda 5" loading="lazy"></div>
+<div class="photo"><img src="sawirro/sawir-6.jpg" alt="Sawirka hadiyadda 6" loading="lazy"></div>
+</div></section>
+<section class="panel controls"><details><summary>⚙ HABEE HADiyaddaada (magac & farriin)</summary>
+<form id="editForm"><label>Magaca qofka qaadanaya<input id="recipient" value="Maaria Maxamed Omar"></label>
+<label>Magacaaga / qofka diraya<input id="sender" value="Aniga"></label>
+<label>Farriintaada<textarea id="msg">Sanad cusub oo farxad, caafimaad iyo guul kuu horseeda ayaan kuu rajaynayaa.
+Waxaan rajaynayaa in riyooyinkaaga iyo qorshayaashaadu rumoobaan.
+Mahadsanid inaad tahay qof gaar ah.</textarea></label>
+<button type="submit">Cusboonaysii hadiyadda</button></form></details></section>
+<p class="note">Made with love • Digital New Year Gift</p></main>
+<script>
+const $=id=>document.getElementById(id), env=$('envelope');
+function openGift(){env.classList.add('open');$('letter').classList.add('show');$('envelopePanel').style.minHeight='130px';$('letter').scrollIntoView({behavior:'smooth',block:'center'});}
+env.addEventListener('click',openGift);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift();}});
+$('editForm').addEventListener('submit',e=>{e.preventDefault();let n=$('recipient').value.trim()||'Qof Gaar Ah';$('toLine').textContent='GIFT MADE JUST FOR '+n.toUpperCase();$('signature').textContent='— '+($('sender').value.trim()||'Aniga');$('letterMessage').textContent=$('msg').value;});
+</script></body></html>
